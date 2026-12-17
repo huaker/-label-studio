@@ -157,7 +157,7 @@ jobs:
           echo "::set-output name=commit::$(git rev-parse HEAD)"
           git push origin HEAD:refs/heads/${{ steps.calculate_branch_name_and_version.outputs.release_branch }}
 
-      - uses: actions/cache@v3
+      - uses: actions/cache@v6
         name: Configure pip cache
         id: pip-cache
         with:
